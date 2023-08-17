@@ -349,7 +349,7 @@ PYTHONPATH=src:install/lib/python3.10/site-packages
 
 .pre-commit-config관련한 내용입니다. 사실 이 부분은 자세하게 할 내용이 따로 없고 세미나 했던 내용을 참고하면 됩니다.
 
-[pre-commit 간단 세미나](https://www.notion.so/pre-commit-21ca5543e7a447d98ce07e349e7763fe?pvs=21)
+[pre-commit 간단 세미나](https://kim-jeong-han.notion.site/precommit-semminar-3e4b1d77e1074a0b959a94683be81b7a?pvs=4)
 
 중요한 것은 git clone을 진행한 다음에 `pre-commit install` 반드시 해줘야 활성화 된다는 것 입니다.
 
@@ -405,7 +405,8 @@ debug및 실행파일의 실행을 위해 setting해놓은 부분입니다.
 
 `F5`를 통해 쉽게 debug할 수 있습니다.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8e9eecd7-301d-458b-8d87-32826767425f/Untitled.png)
+![image](https://github.com/Kim-JeongHan/ROS_dev_template/assets/98142496/3d88f43e-9552-402c-a270-56908e3b4165)
+
 
 - python : python debug이다. 이는 현재 내가 키고있는 python file을 debugging한다.
 - gdb launch (merge-install) : [[gdb debug에 대한 사용방법](https://jangpd007.tistory.com/54)](https://jangpd007.tistory.com/54)
@@ -508,7 +509,8 @@ debug및 실행파일의 실행을 위해 setting해놓은 부분입니다.
 
 `Ctrl+alt+p` 를 누르고  tasks를 검색하면 본인이 추가해놓은 tasks와 관련된 추가적인 자동 단축키를 사용할 수 있습니다.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/004f1478-9731-4d92-aa88-add5feee6894/Untitled.png)
+![image](https://github.com/Kim-JeongHan/ROS_dev_template/assets/98142496/076177a0-f55a-46d5-aaca-2d9180f051ec)
+
 
 Run task에 build, clean, debug등 다양한 기능을 추가해놓았습니다. 클릭하게 되면 자동으로 해당기능을 사용할 수 있습니다. 밑에서 수행하는 기능에대한 설명을 하나씩 설명하겠습니다.
 
